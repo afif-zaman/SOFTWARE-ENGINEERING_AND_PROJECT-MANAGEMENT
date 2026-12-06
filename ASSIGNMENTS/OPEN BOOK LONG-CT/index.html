@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Spring Boot Cognitive Skills Assessment - Afif Zaman, IT23059">
+<title>Spring Boot Cognitive Skills Assessment | Afif Zaman</title>
+<style>
+:root{--bg:#f4f6fb;--surface:#fff;--surface2:#f8faff;--text:#172033;--muted:#647089;--line:#e2e7f0;--accent:#3157d5;--accent2:#203fae;--code:#111827;--codeText:#e5edf8;--green:#16845b;--shadow:0 10px 30px rgba(26,42,78,.08)}
+[data-theme="dark"]{--bg:#101522;--surface:#171f30;--surface2:#1d2940;--text:#edf2ff;--muted:#aab6cc;--line:#2c3950;--accent:#91aaff;--accent2:#b6c5ff;--code:#0b101b;--codeText:#e5edf8;--green:#65d6a5;--shadow:0 10px 30px rgba(0,0,0,.22)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;transition:background .2s,color .2s}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.topinner{max-width:1440px;margin:auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:800;letter-spacing:.02em}.actions{display:flex;gap:9px;align-items:center}.btn{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:10px;padding:8px 12px;font-weight:650;cursor:pointer}.btn:hover{border-color:var(--accent);color:var(--accent)}.layout{max-width:1440px;margin:28px auto;padding:0 24px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:26px}.sidebar{position:sticky;top:82px;align-self:start;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow);max-height:calc(100vh - 105px);overflow:auto}.side-title{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);font-weight:800;margin:2px 0 12px}.nav a{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:9px;color:var(--muted);font-size:13px;font-weight:650}.nav a:hover,.nav a.active{background:var(--surface2);color:var(--accent);text-decoration:none}.num{width:23px;height:23px;display:grid;place-items:center;border-radius:7px;background:var(--bg);font-size:11px}.main{min-width:0}.hero{background:linear-gradient(125deg,#172b62,#3157d5 60%,#637de0);color:white;border-radius:20px;padding:34px;box-shadow:var(--shadow);margin-bottom:22px}.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:800;opacity:.8}.hero h1{font-size:clamp(28px,4vw,43px);line-height:1.12;margin:10px 0 12px;max-width:800px}.hero p{max-width:760px;color:#e4eaff;margin:0}.repo{display:inline-flex;margin-top:18px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);border-radius:9px;padding:8px 12px;color:white;font-size:13px;font-weight:700}.meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 22px}.meta-card{background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:14px 16px}.meta-card small{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em;font-weight:750}.meta-card strong{display:block;margin-top:4px;font-size:14px}.panel,.question{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:18px;box-shadow:var(--shadow)}h2{font-size:22px;line-height:1.3;margin:0 0 14px}h3{font-size:16px;margin:20px 0 8px}p{margin:8px 0 12px}.muted{color:var(--muted)}.question{scroll-margin-top:88px}.qhead{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:10px}.qtag{font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--accent);text-transform:uppercase}.qhead h2{margin:3px 0 0}.pill{white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:4px 9px;color:var(--muted);font-size:11px;font-weight:700}.issue-list{padding-left:21px}.issue-list li{padding:2px 0}.code-wrap{position:relative;margin:12px 0 18px}.code-label{display:flex;justify-content:space-between;align-items:center;background:#202b40;color:#c9d5e8;padding:7px 12px;border-radius:10px 10px 0 0;font-size:11px;font-weight:750;letter-spacing:.06em;text-transform:uppercase}.copy{border:1px solid #53617a;background:#2a3851;color:#f4f7ff;border-radius:6px;padding:3px 8px;font-size:11px;cursor:pointer}.copy:hover{background:#3b4c6b}pre{margin:0;background:var(--code);color:var(--codeText);padding:17px 18px;border-radius:0 0 10px 10px;overflow:auto;font:12.5px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;tab-size:4}code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.explain{background:var(--surface2);border-left:3px solid var(--accent);padding:12px 15px;border-radius:0 9px 9px 0;margin-top:10px}.explain p:last-child{margin-bottom:0}.subtle{font-size:13px;color:var(--muted)}.footer{padding:22px 8px 50px;text-align:center;color:var(--muted);font-size:12px}.toplink{display:inline-block;margin-top:8px}.search{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--text);margin:0 0 14px;outline:none}.search:focus{border-color:var(--accent)}.notice{border:1px solid var(--line);background:var(--surface2);padding:13px 15px;border-radius:11px;color:var(--muted);font-size:13px}.hidden{display:none!important}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.sidebar{position:static;max-height:none}.nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.meta{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.topinner{padding:10px 14px}.layout{padding:0 13px;margin:16px auto}.hero{padding:24px 20px}.panel,.question{padding:18px}.meta{gap:8px}.meta-card{padding:11px}.meta-card strong{font-size:12px}.nav{grid-template-columns:1fr 1fr}.actions .btn{padding:7px 9px;font-size:12px}}
+@media print{.topbar,.sidebar,.actions,.copy,.search,.toplink{display:none!important}.layout{display:block;max-width:none;margin:0;padding:0}.hero{background:#203b83!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}.panel,.question{box-shadow:none;break-inside:avoid;border:1px solid #ccc}.code-wrap{break-inside:avoid}body{background:white;color:#111}.meta-card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topinner"><div class="brand">SPRING BOOT <span style="color:var(--accent)">/</span> ASSESSMENT</div><div class="actions"><button class="btn" id="themeBtn" type="button" aria-label="Toggle dark mode">◐ Theme</button><button class="btn" onclick="window.print()" type="button">Print / Save PDF</button></div></div></header>
+<div class="layout">
+<aside class="sidebar"><div class="side-title">Assessment contents</div><input class="search" id="search" type="search" placeholder="Search questions…" aria-label="Search questions"><nav class="nav" id="nav">
+<a href="#q1"><span class="num">01</span> Framework basics</a><a href="#q2"><span class="num">02</span> Stereotypes</a><a href="#q3"><span class="num">03</span> Dependency injection</a><a href="#q4"><span class="num">04</span> Bean ambiguity</a><a href="#q5"><span class="num">05</span> IoC configuration</a><a href="#q6"><span class="num">06</span> JPA entity</a><a href="#q7"><span class="num">07</span> JPA repository</a><a href="#q8"><span class="num">08</span> JDBC</a><a href="#q9"><span class="num">09</span> REST controller</a><a href="#q10"><span class="num">10</span> HTTP semantics</a><a href="#conclusion"><span class="num">✓</span> Conclusion</a>
+</nav></aside>
+<main class="main" id="top">
+<section class="hero"><div class="eyebrow">Software Engineering and Project Management</div><h1>Spring Boot Cognitive Skills Assessment</h1><p>A structured review of ten Spring Boot code snippets, identifying programming errors, explaining their causes, and presenting corrected implementations.</p><a class="repo" href="https://github.com/afif-zaman/SOFTWARE-ENGINEERING_AND_PROJECT-MANAGEMENT" target="_blank" rel="noopener">↗ GitHub Repository</a></section>
+<section class="meta" aria-label="Assignment information"><div class="meta-card"><small>Student</small><strong>Afif Zaman</strong></div><div class="meta-card"><small>Student ID</small><strong>IT23059</strong></div><div class="meta-card"><small>Department</small><strong>Department of ICT</strong></div><div class="meta-card"><small>University</small><strong>MBSTU</strong></div></section>
+<section class="panel"><h2>Assignment overview</h2><p class="muted">Topics: Framework, JPA, Annotation, Dependency Injection, IoC, JDBC, and REST API.</p><p>This assessment contains 10 questions worth 0.5 marks each, for a total of 5 marks. Each question requires identifying all relevant errors and explaining how to correct them.</p><div class="notice"><strong>Note:</strong> The examples use modern Spring Boot conventions. Depending on the Spring Boot version, persistence imports may use <code>jakarta.persistence</code> or the older <code>javax.persistence</code> namespace.</div></section>
+
+<section class="question" id="q1" data-search="framework basics main class springapplication run springbootapplication">
+<div class="qhead"><div><div class="qtag">Question 01</div><h2>Framework Basics — Main Class</h2></div><span class="pill">0.5 marks</span></div>
+<h3>Identified errors</h3><ol class="issue-list"><li>The <code>SpringApplication</code> import is missing.</li><li>The <code>@SpringBootApplication</code> annotation is missing.</li><li><code>SpringApplication.run()</code> is called without passing the <code>args</code> parameter.</li><li>Without the Spring Boot application annotation, the class is not configured to enable component scanning and auto-configuration through the standard main-class setup.</li></ol>
+<h3>Corrected code</h3><div class="code-wrap"><div class="code-label">Java <button class="copy">Copy code</button></div><pre><code>package com.example.demo;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class DemoApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.run(DemoApplication.class, args);
+    }
+}</code></pre></div>
+<div class="explain"><strong>Explanation</strong><p><code>@SpringBootApplication</code> marks the main class of a Spring Boot application. It combines <code>@Configuration</code>, <code>@EnableAutoConfiguration</code>, and <code>@ComponentScan</code>. <code>SpringApplication.run()</code> starts the application and initializes the Spring Application Context. Passing <code>args</code> makes command-line arguments available to the application.</p></div></section>
+
+<section class="question" id="q2" data-search="annotation stereotypes repository service orderservice orderrepository bean injection">
+<div class="qhead"><div><div class="qtag">Question 02</div><h2>Annotation — Stereotypes</h2></div><span class="pill">0.5 marks</span></div>
+<h3>Identified errors</h3><ol class="issue-list"><li><code>@Repository</code> is incorrectly applied to <code>OrderService</code>; the service should use <code>@Service</code>.</li><li><code>OrderRepository</code> has no Spring stereotype annotation, so component scanning will not register it as a Bean.</li><li>Because the repository is not a Spring Bean, it cannot be injected into the service.</li></ol>
+<h3>Corrected code — OrderService.java</h3><div class="code-wrap"><div class="code-label">Java <button class="copy">Copy code</button></div><pre><code>import java.util.List;
+import org.springframework.stereotype.Service;
+
+@Service
+public class OrderService {
+
+    private final OrderRepository orderRepository;
+
+    public OrderService(OrderRepository orderRepository) {
+        this.orderRepository = orderRepository;
+    }
+
+    public List&lt;Order&gt; findAll() {
+        return orderRepository.findAll();
+    }
+}</code></pre></div>
+<h3>OrderRepository.java</h3><div class="code-wrap"><div class="code-label">Java <button class="copy">Copy code</button></div><pre><code>import java.util.ArrayList;
+import java.util.List;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public class OrderRepository {
+
+    public List&lt;Order&gt; findAll() {
+        return new ArrayList&lt;&gt;();
+    }
+}</code></pre></div>
+<div class="explain"><strong>Explanation</strong><p><code>@Service</code> identifies a class containing business logic. <code>@Repository</code> identifies a data-access component and supports persistence exception translation. Spring detects both classes through component scanning and registers them as Beans. Constructor injection supplies the repository to the service.</p></div></section>
+
+<section class="question" id="q3" data-search="dependency injection paymentservice paymentgateway constructor postconstruct lifecycle nullpointerexception">
+<div class="qhead"><div><div class="qtag">Question 03</div><h2>Dependency Injection</h2></div><span class="pill">0.5 marks</span></div>
+<h3>Identified errors</h3><ol class="issue-list"><li>The <code>gateway</code> field uses field injection.</li><li>The constructor runs before Spring performs field injection.</li><li>Therefore, <code>gateway</code> is still <code>null</code> when <code>gateway.init()</code> is called.</li><li>This causes a <code>NullPointerException</code> during object construction.</li></ol>
+<h3>Solution 1 — Constructor injection</h3><div class="code-wrap"><div class="code-label">Java <button class="copy">Copy code</button></div><pre><code>import org.springframework.stereotype.Service;
+
+@Service
+public class PaymentService {
+
+    private final PaymentGateway gateway;
+
+    public PaymentService(PaymentGateway gateway) {
+        this.gateway = gateway;
+        this.gateway.init();
+    }
+}</code></pre></div>
+<h3>Solution 2 — Lifecycle callback</h3><div class="code-wrap"><div class="code-label">Java <button class="copy">Copy code</button></div><pre><code>import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+import jakarta.annotation.PostConstruct;
+
+@Service
+public class PaymentService {
+
+    @Autowired
+    private PaymentGateway gateway;
+
+    @PostConstruct
+    public void initialize() {
+        gateway.init();
+    }
+}</code></pre></div>
+<div class="explain"><strong>Explanation</strong><p>Java executes the constructor before Spring injects dependencies into fields. Constructor injection provides the dependency when the object is created. Alternatively, <code>@PostConstruct</code> marks a method to run after dependency injection is complete. Both approaches ensure that the gateway is available before initialization.</p></div></section>
+
+<section class="question" id="q4" data-search="dependency injection ambiguity notifier email sms primary qualifier no unique bean definition">
+<div class="qhead"><div><div class="qtag">Question 04</div><h2>Dependency Injection — Ambiguity</h2></div><span class="pill">0.5 marks</span></div>
+<h3>Identified errors</h3><ol class="issue-list"><li>Both <code>EmailNotifier</code> and <code>SmsNotifier</code> implement the same <code>Notifier</code> interface.</li><li>Both implementations are registered as Spring Beans through <code>@Component</code>.</li><li>Spring finds two matching Beans when injecting <code>Notifier</code> into <code>AlertService</code>.</li><li>This causes a <code>NoUniqueBeanDefinitionException</code>, commonly surfaced as an <code>UnsatisfiedDependencyException</code> during startup.</li></ol>
+<h3>Solution 1 — Using @Primary</h3><div class="code-wrap"><div class="code-label">Java <button class="copy">Copy code</button></div><pre><code>import org.springframework.context.annotation.Primary;
+import org.springframework.stereotype.Component;
+
+@Component
+@Primary
+public class EmailNotifier implements Notifier {
+
+    public void send(String msg) {
+        // email
+    }
+}</code></pre></div>
+<h3>Solution 2 — Using @Qualifier</h3><div class="code-wrap"><div class="code-label">Java <button class="copy">Copy code</button></div><pre><code>import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.stereotype.Service;
+
+@Service
+public class AlertService {
+
+    private final Notifier notifier;
+
+    public AlertService(
+            @Qualifier("smsNotifier") Notifier notifier) {
+        this.notifier = notifier;
+    }
+}</code></pre></div>
+<div class="explain"><strong>Explanation</strong><p>When multiple Beans implement the same interface, Spring needs to know which implementation to inject. <code>@Primary</code> marks the default Bean. <code>@Qualifier</code> explicitly selects a Bean by its name or qualifier. Either approach resolves the ambiguity.</p></div></section>
+
+<section class="question" id="q5" data-search="ioc bean configuration appconfig datasource new instance container inversion of control">
+<div class="qhead"><div><div class="qtag">Question 05</div><h2>IoC — Bean Configuration</h2></div><span class="pill">0.5 marks</span></div>
+<h3>Identified errors</h3><ol class="issue-list"><li><code>AppConfig</code> is manually instantiated using <code>new</code>.</li><li>The <code>DataSource</code> is manually obtained instead of being injected by Spring.</li><li>This bypasses the Spring container and violates the intended Inversion of Control approach.</li><li>A manually created configuration object is outside Spring's configuration management. Calling its method directly may create another <code>DataSource</code> rather than retrieving the managed Bean.</li></ol>
+<h3>Corrected code — AppConfig.java</h3><div class="code-wrap"><div class="code-label">Java <button class="copy">Copy code</button></div><pre><code>import javax.sql.DataSource;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import com.zaxxer.hikari.HikariDataSource;
+
+@Configuration
+public class AppConfig {
+
+    @Bean
+    public DataSource dataSource() {
+        return new HikariDataSource();
+    }
+}</code></pre></div>
+<h3>ReportService.java</h3><div class="code-wrap"><div class="code-label">Java <button class="copy">Copy code</button></div><pre><code>import javax.sql.DataSource;
+import org.springframework.stereotype.Service;
+
+@Service
+public class ReportService {
+
+    private final DataSource dataSource;
+
+    public ReportService(DataSource dataSource) {
+        this.dataSource = dataSource;
+    }
+
+    public void run() {
+        // use the injected DataSource
+    }
+}</code></pre></div>
+<div class="explain"><strong>Explanation</strong><p>Inversion of Control means the Spring container manages object creation, configuration, and dependency injection. <code>@Configuration</code> identifies a configuration class, and <code>@Bean</code> registers its returned object with the container. Manually creating <code>AppConfig</code> bypasses the container. Constructor injection lets Spring supply the managed <code>DataSource</code> to <code>ReportService</code>.</p></div></section>
+
+<section class="question" id="q6" data-search="jpa entity mapping student id column semicolon syntax primary key">
+<div class="qhead"><div><div class="qtag">Question 06</div><h2>JPA — Entity Mapping</h2></div><span class="pill">0.5 marks</span></div>
+<h3>Identified errors</h3><ol class="issue-list"><li>The <code>@Id</code> annotation is missing from the <code>id</code> field. A JPA entity must have a primary key.</li><li>The <code>email</code> field declaration is missing a semicolon, causing a Java syntax error.</li><li>The required JPA imports for <code>@Entity</code>, <code>@Id</code>, and <code>@Column</code> are missing from the provided snippet.</li><li>An ID generation strategy should be specified if the application expects the database to generate the primary key automatically.</li></ol>
+<h3>Corrected code</h3><div class="code-wrap"><div class="code-label">Java <button class="copy">Copy code</button></div><pre><code>import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Column;
+
+@Entity
+public class Student {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    private String name;
+
+    @Column(name = "email")
+    private String email;
+
+    public Student() {
+    }
+}</code></pre></div>
+<div class="explain"><strong>Explanation</strong><p><code>@Entity</code> marks the class as a JPA entity. <code>@Id</code> identifies its primary key. <code>@GeneratedValue</code> specifies the ID generation strategy, and <code>@Column</code> maps a field to a database column. The missing semicolon must also be corrected. JPA entities require a public or protected no-argument constructor; the supplied public constructor satisfies that requirement.</p></div></section>
+
+<section class="question" id="q7" data-search="jpa repository interface jparepository generics derived query method parameters name age">
+<div class="qhead"><div><div class="qtag">Question 07</div><h2>JPA — Repository</h2></div><span class="pill">0.5 marks</span></div>
+<h3>Identified errors</h3><ol class="issue-list"><li>The repository is declared as a class, but Spring Data JPA repositories should be declared as interfaces.</li><li><code>JpaRepository</code> requires two generic parameters: the entity type and primary key type.</li><li>The original code provides only one generic parameter.</li><li><code>findByNameAndAge()</code> contains two search conditions but accepts only one parameter.</li><li>The <code>Student</code> entity must contain matching <code>name</code> and <code>age</code> properties.</li></ol>
+<h3>Corrected code — StudentRepository.java</h3><div class="code-wrap"><div class="code-label">Java <button class="copy">Copy code</button></div><pre><code>import java.util.List;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface StudentRepository
+        extends JpaRepository&lt;Student, Long&gt; {
+
+    List&lt;Student&gt; findByNameAndAge(String name, int age);
+}</code></pre></div>
+<h3>Student.java — required properties</h3><div class="code-wrap"><div class="code-label">Java <button class="copy">Copy code</button></div><pre><code>import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+
+@Entity
+public class Student {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    private String name;
+    private int age;
+
+    public Student() {
+    }
+}</code></pre></div>
+<div class="explain"><strong>Explanation</strong><p><code>JpaRepository&lt;Student, Long&gt;</code> specifies the entity type and its primary key type. Spring Data JPA generates queries from method names. Since the method uses both <code>Name</code> and <code>Age</code>, it needs corresponding <code>name</code> and <code>age</code> parameters and matching entity properties.</p></div></section>
+
+<section class="question" id="q8" data-search="jdbc sql injection preparedstatement resource management connection statement resultset">
+<div class="qhead"><div><div class="qtag">Question 08</div><h2>JDBC</h2></div><span class="pill">0.5 marks</span></div>
+<h3>Identified errors</h3><ol class="issue-list"><li><strong>SQL Injection:</strong> The <code>city</code> parameter is directly concatenated into the SQL query. Untrusted input could change the meaning of the SQL statement.</li><li><strong>Resource Management:</strong> The <code>Connection</code>, <code>Statement</code>, and <code>ResultSet</code> are not closed after use. This can cause database resource leaks.</li></ol>
+<h3>Corrected code using PreparedStatement</h3><div class="code-wrap"><div class="code-label">Java <button class="copy">Copy code</button></div><pre><code>import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.util.ArrayList;
+import java.util.List;
+
+public List&lt;String&gt; getNames(String city) throws SQLException {
+
+    String sql = "SELECT name FROM users WHERE city = ?";
+    List&lt;String&gt; names = new ArrayList&lt;&gt;();
+
+    try (
+        Connection conn =
+                DriverManager.getConnection(url, user, pass);
+        PreparedStatement stmt = conn.prepareStatement(sql)
+    ) {
+        stmt.setString(1, city);
+
+        try (ResultSet rs = stmt.executeQuery()) {
+            while (rs.next()) {
+                names.add(rs.getString("name"));
+            }
+        }
+    }
+
+    return names;
+}</code></pre></div>
+<div class="explain"><strong>Explanation</strong><p><code>PreparedStatement</code> uses a <code>?</code> placeholder and supplies the city value separately with <code>setString()</code>. This helps prevent SQL injection by separating SQL instructions from user input. Try-with-resources automatically closes the connection, statement, and result set, including when an exception occurs.</p></div></section>
+
+<section class="question" id="q9" data-search="rest api controller requestmapping get pathvariable post requestbody json restcontroller">
+<div class="qhead"><div><div class="qtag">Question 09</div><h2>REST API — Controller</h2></div><span class="pill">0.5 marks</span></div>
+<h3>Identified errors</h3><ol class="issue-list"><li><code>@Controller</code> is used instead of <code>@RestController</code>. A regular controller does not automatically serialize returned objects into JSON response bodies.</li><li><code>@PathVariable</code> is missing from the <code>id</code> parameter, so the URL value in <code>/{id}</code> is not explicitly bound to the method parameter.</li><li><code>@RequestBody</code> is missing from the POST method's <code>User</code> parameter, so the incoming JSON body is not explicitly converted into a <code>User</code> object.</li><li>Constructor injection is preferable to field injection for the <code>UserService</code> dependency.</li></ol>
+<h3>Corrected code</h3><div class="code-wrap"><div class="code-label">Java <button class="copy">Copy code</button></div><pre><code>import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.RequestBody;
+
+@RestController
+@RequestMapping("/api/users")
+public class UserController {
+
+    private final UserService userService;
+
+    public UserController(UserService userService) {
+        this.userService = userService;
+    }
+
+    @GetMapping("/{id}")
+    public User getUser(@PathVariable Long id) {
+        return userService.findById(id);
+    }
+
+    @PostMapping
+    public User create(@RequestBody User user) {
+        return userService.save(user);
+    }
+}</code></pre></div>
+<div class="explain"><strong>Explanation</strong><p><code>@RestController</code> combines <code>@Controller</code> and <code>@ResponseBody</code>, allowing returned Java objects to be serialized into response bodies, commonly JSON. <code>@PathVariable</code> binds the ID from <code>/api/users/{id}</code>. <code>@RequestBody</code> tells Spring to read the request body and convert the JSON into a <code>User</code> object.</p></div></section>
+
+<section class="question" id="q10" data-search="rest api http semantics optional get delete mapping uri response status codes">
+<div class="qhead"><div><div class="qtag">Question 10</div><h2>REST API — HTTP Semantics and Error Handling</h2></div><span class="pill">0.5 marks</span></div>
+<h3>Identified errors</h3><ol class="issue-list"><li><strong>Unsafe Optional handling:</strong> <code>findById(id).get()</code> is called without checking whether the product exists. If it does not exist, this throws a <code>NoSuchElementException</code>.</li><li><strong>Incorrect HTTP method:</strong> The delete operation uses <code>@PostMapping</code>, but a resource deletion should use <code>@DeleteMapping</code>.</li><li><strong>URI convention:</strong> The URI <code>/delete/{id}</code> is unnecessary. REST APIs generally identify the resource with <code>/api/products/{id}</code> and use the HTTP method to describe the operation.</li><li><strong>Response status:</strong> Returning the plain string <code>"deleted"</code> does not clearly communicate an appropriate HTTP status. The controller should return meaningful statuses such as <code>404 Not Found</code> or <code>204 No Content</code>.</li></ol>
+<h3>Corrected code</h3><div class="code-wrap"><div class="code-label">Java <button class="copy">Copy code</button></div><pre><code>import java.util.Optional;
+
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.DeleteMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+
+@RestController
+@RequestMapping("/api/products")
+public class ProductController {
+
+    private final ProductRepository repo;
+
+    public ProductController(ProductRepository repo) {
+        this.repo = repo;
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity&lt;Product&gt; get(@PathVariable Long id) {
+
+        Optional&lt;Product&gt; product = repo.findById(id);
+
+        return product
+                .map(ResponseEntity::ok)
+                .orElseGet(() -&gt; ResponseEntity.notFound().build());
+    }
+
+    @DeleteMapping("/{id}")
+    public ResponseEntity&lt;Void&gt; delete(@PathVariable Long id) {
+
+        if (!repo.existsById(id)) {
+            return ResponseEntity.notFound().build();
+        }
+
+        repo.deleteById(id);
+
+        return ResponseEntity.noContent().build();
+    }
+}</code></pre></div>
+<div class="explain"><strong>Explanation</strong><p><code>findById()</code> returns an <code>Optional&lt;Product&gt;</code>, which may or may not contain a product. Using <code>map()</code> and <code>orElseGet()</code> handles both cases without directly calling <code>get()</code>. <code>@DeleteMapping</code> correctly represents a DELETE request, and <code>/api/products/{id}</code> identifies the resource.</p><p>The corrected response statuses are:</p><ul><li><code>200 OK</code> — the product was found and returned.</li><li><code>404 Not Found</code> — the requested product does not exist.</li><li><code>204 No Content</code> — the product was successfully deleted.</li></ul></div></section>
+
+<section class="panel" id="conclusion"><h2>Conclusion</h2><p>This assessment covers common programming errors in Spring Boot applications and demonstrates how to correct them using appropriate framework features and programming practices.</p><p>The exercises reinforce understanding of Spring Boot configuration, stereotype annotations, Dependency Injection, Bean ambiguity, Inversion of Control, JPA entity mapping, repository interfaces, JDBC security, REST controller annotations, HTTP methods, URI conventions, and response status codes.</p><h3>References</h3><ol><li><a href="https://docs.spring.io/spring-boot/index.html" target="_blank" rel="noopener">Spring Boot Documentation</a></li><li><a href="https://docs.spring.io/spring-framework/reference/" target="_blank" rel="noopener">Spring Framework Documentation</a></li><li><a href="https://docs.spring.io/spring-data/jpa/reference/" target="_blank" rel="noopener">Spring Data JPA Documentation</a></li><li><a href="https://jakarta.ee/specifications/persistence/" target="_blank" rel="noopener">Jakarta Persistence Specification</a></li><li><a href="https://docs.oracle.com/javase/tutorial/jdbc/" target="_blank" rel="noopener">Java JDBC Tutorial</a></li></ol><p class="subtle">The supplied course tutorial should also be consulted as required by the assignment instructions.</p></section>
+<footer class="footer">Spring Boot Cognitive Skills Assessment · Afif Zaman · IT23059<br><a class="toplink" href="#top">Back to top ↑</a></footer>
+</main></div>
+<script>
+const root=document.documentElement;
+const themeBtn=document.getElementById('themeBtn');
+const savedTheme=localStorage.getItem('assessment-theme');
+if(savedTheme)root.setAttribute('data-theme',savedTheme);
+themeBtn.addEventListener('click',()=>{const next=root.getAttribute('data-theme')==='dark'?'light':'dark';if(next==='light')root.removeAttribute('data-theme');else root.setAttribute('data-theme','dark');localStorage.setItem('assessment-theme',next)});
+document.querySelectorAll('.copy').forEach(btn=>btn.addEventListener('click',async()=>{const code=btn.closest('.code-wrap').querySelector('code').innerText;try{await navigator.clipboard.writeText(code);btn.textContent='Copied!';setTimeout(()=>btn.textContent='Copy code',1400)}catch(e){btn.textContent='Select code';}}));
+const search=document.getElementById('search');const questions=[...document.querySelectorAll('.question')];const navLinks=[...document.querySelectorAll('.nav a[href^="#q"]')];
+search.addEventListener('input',()=>{const term=search.value.trim().toLowerCase();questions.forEach(q=>{const match=!term||q.innerText.toLowerCase().includes(term)||(q.dataset.search||'').includes(term);q.classList.toggle('hidden',!match);});navLinks.forEach(a=>{const q=document.querySelector(a.getAttribute('href'));a.classList.toggle('hidden',q.classList.contains('hidden'));});});
+const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){navLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id));}})},{rootMargin:'-20% 0px -70% 0px'});questions.forEach(q=>observer.observe(q));
+</script>
+</body>
+</html>
