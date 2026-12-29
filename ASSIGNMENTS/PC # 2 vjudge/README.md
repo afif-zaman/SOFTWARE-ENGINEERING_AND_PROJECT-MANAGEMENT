@@ -1,4 +1,6 @@
-PC #2
+## PC #2
+
+## Student Information
 
 **Student Name:** Afif Zaman  
 **Student ID:** IT23059  
